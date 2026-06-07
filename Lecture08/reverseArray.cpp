@@ -1,3 +1,6 @@
+#include <bits/stdc++.h>
+using namespace std;
+
 // Link: https://strikes.in/practice/68ac0c51b68bc4c304e47837
 
 void reverseArray(vector<int> &arr)

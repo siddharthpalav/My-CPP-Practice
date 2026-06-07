@@ -1,3 +1,6 @@
+#include <bits/stdc++.h>
+using namespace std;
+
 // Link: https://www.geeksforgeeks.org/problems/missing-number-in-array1416/1?utm_medium=article_practice_tab&utm_campaign=article_practice_tab&utm_source=geeksforgeeks#approach-3-using-xor-operation-on-time-and-o1-space
 
 // first solution
